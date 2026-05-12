@@ -12,7 +12,6 @@ public class MockJobFetcher extends BaseJobFetcher{
 
     @Override
     public List<Job> fetchJobs() {
-        super.fetchJobs();
 
         Job job1 = new Job();
         job1.setTitle("Software Engineer");

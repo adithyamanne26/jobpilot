@@ -12,8 +12,6 @@ public class AdzunaFetcher extends BaseJobFetcher{
 
     @Override
     public List<Job> fetchJobs() {
-        super.fetchJobs();
-
         System.out.println("Connecting to Adzuna API...");
         return new ArrayList<>();
     }

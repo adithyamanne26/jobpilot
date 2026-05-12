@@ -17,3 +17,17 @@
 - Polymorphism = same variable type, different behaviour at runtime
 - A List<BaseJobFetcher> can hold any child type — swap without changing the loop
 - Parent methods must be `public` for child classes in other packages to override them
+
+## Week 3 — Interfaces & Abstraction
+
+- Interface = a contract — defines what must be done, never how
+- Abstract class = partial blueprint — some implemented, some forced on children
+- `implements` = signing a contract, must provide all method bodies
+- `extends` = inheriting identity and implementation from parent
+- A class can implement multiple interfaces but extend only one class
+- Multiple inheritance is blocked because two parents could have same method with different implementations — the Diamond Problem
+- Interface methods are implicitly public — no need to write it
+- Abstract methods have no body — just signature ending with semicolon
+- You cannot instantiate an abstract class directly
+- Use interface when unrelated classes share a capability
+- Use abstract class when related classes share code but force child behaviour
